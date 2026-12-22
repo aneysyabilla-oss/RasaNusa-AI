@@ -23,7 +23,7 @@ DB_PATH = ROOT_DIR / "database" / "rasanusa.db"
 
 # Pengaturan API Kenari
 KENARI_URL = "https://kenari.id/v1/chat/completions"
-MODEL = "glm-4-7-flash:free"
+MODEL = "qwen3-8-27b:free"
 
 RETRY_STATUS_CODES = {429, 500, 502, 503, 504}
 
